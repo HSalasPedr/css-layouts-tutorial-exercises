@@ -1,4 +1,31 @@
 /* your code here */
+.wrapper {
+	display: block;
+	width: 100%;
+	height: 300px;
+	flex-direction: row;
+	color: blue;
+}
+header {
+	margin-left: 10px;
+	margin-right: 10px;
+}
+.secondWrapper {
+	display: flex;
+	width: 100%;
+	height: 400px;
+	gap: 10px;
+}
+
+nav {
+	width: 20%;
+	margin-left: 10px;
+}
+
+section {
+	width: 80%;
+	margin-right: 10px;
+}
 
 /**************************************
 DON'T CHANGE ANYTHING AFTER THIS LINE
